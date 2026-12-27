@@ -1,0 +1,7 @@
+# Phase 1 smoke test. Unknown settings are errors.
+name: smoke
+seed: 0
+expected_devices: 8
+matrix_size: 4096      # width of the square BF16 matrices in the timing test
+steps_per_call: 50     # multiplications inside one compiled call
+timed_calls: 5
